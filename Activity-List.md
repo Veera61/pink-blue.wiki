@@ -25,3 +25,13 @@ Add a button in the html page and name it as `Duplicate`. on click of this butto
  - you can use ngif or ngClass as poer your understanding.
  
 topic - ngIf, ngClass
+
+## ACT04 - Create a simple reactive form
+- Create a simple reactive form with username and password
+- Add the login button also
+- Login button should be disabled if form is invalid
+- as of not no need of any specific validations just we are expecting that those fields are not empty
+
+## ACT04.01 - Add validations to existing form controls
+- add custom validation where user can enter only numbers, chars, "!@#$%." chars
+topic - Regex Validation
