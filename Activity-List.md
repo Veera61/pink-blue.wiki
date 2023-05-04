@@ -35,3 +35,14 @@ topic - ngIf, ngClass
 ## ACT04.01 - Add validations to existing form controls
 - add custom validation where user can enter only numbers, chars, "!@#$%." chars
 topic - Regex Validation
+
+## ACT04.02 - Add custom form validator
+- Add new fields called "Password" and "Confirm Password"
+- Add custom validation which should validate both password should be same or not.
+- If both passwords are not matched then show the error message like "password is not matching" below the "confirm password" field.
+
+## ACT05 - Form Array
+- In this activity, add form groups dynamically.
+- in the ui show the "+ add new user" icon to add the form groups.
+- Each group consist of name and age fields
+- on each "+ add user" button click, add the form group to the formarray and show it in the ui.
